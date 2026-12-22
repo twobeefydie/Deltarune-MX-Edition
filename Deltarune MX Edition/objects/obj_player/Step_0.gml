@@ -29,14 +29,14 @@ if (can_move){
 	y += yspd
 
 	if (xspd > 0){
-		sprite_index = spr_playerwr
+		sprite_index = spr_kriswr
 		} else if (xspd < 0){
-			sprite_index = spr_playerwl
+			sprite_index = spr_kriswl
 		}
 		if (yspd > 0){
-			sprite_index = spr_playerwd
+			sprite_index = spr_kriswd
 		} else if (yspd < 0){
-			sprite_index = spr_playerwu
+			sprite_index = spr_kriswu
 		}
 
 		if(xspd != 0 or yspd != 0){
@@ -49,19 +49,19 @@ if (can_move){
 		x[0] = round(x[0.1])
 		y[0] = round(y[0.1])
 
-		if(sprite_index = spr_playerwd){
+		if(sprite_index = spr_kriswd){
 			facing_direction = 2
 		}
 
-		if(sprite_index = spr_playerwu){
+		if(sprite_index = spr_kriswu){
 			facing_direction = 3
 		}
 
-		if(sprite_index = spr_playerwr){
+		if(sprite_index = spr_kriswr){
 			facing_direction = 0
 		}
 
-		if(sprite_index = spr_playerwl){
+		if(sprite_index = spr_kriswl){
 		facing_direction = 1
 		}
 	}

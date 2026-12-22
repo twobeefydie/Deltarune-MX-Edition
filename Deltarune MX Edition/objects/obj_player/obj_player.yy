@@ -34,6 +34,9 @@
     "name":"spr_kriswd",
     "path":"sprites/spr_kriswd/spr_kriswd.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_kriswd",
+    "path":"sprites/spr_kriswd/spr_kriswd.yy",
+  },
   "visible":true,
 }
